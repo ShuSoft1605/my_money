@@ -1,7 +1,19 @@
-class Money:
-    def __init_(self, rub: int, kop: int):
+class Money(object):
+    def __init__(self, rub: int, kop: int):
         self.rub = rub + kop // 100
         self.kop = kop % 100
+
+    def get_rub(self):
+        return self.rub
+
+    def get_kop(self):
+        return self.kop
+
+    def __str__(self) -> str:
+        return f'{self.rub} руб. {self.kop} коп.'
+
+    def __add__(self, other):
+        return Money(self.rub + other.rub, self.kop + other.kop)
 
 
 if __name__ == '__main__':
@@ -9,3 +21,9 @@ if __name__ == '__main__':
     money2 = Money(30, 330)
     print(f'{money1.rub = }, {money1.kop = }')
     print(f'{money2.rub = }, {money2.kop = }')
+
+    print(f'{money1.get_rub() = }, {money1.get_kop() = }')
+    print(money1)
+    print(money2)
+    money3 = money1 + money2
+    print('Атрибуты экземпляра: ', vars(money1))
