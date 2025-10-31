@@ -22,6 +22,15 @@ class Money(object):
         ''' self(money instanse) будет правым '''
         return self * scalar  ## <=> (self.rub * scalar, self.kop * scalar)
 
+    def __sub__(self, other):
+        ''' - '''
+        pass
+
+
+    def __truediv__(self, other):
+        ''' / '''
+        pass
+
 
 if __name__ == '__main__':
     money1 = Money(20, 120)
