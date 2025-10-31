@@ -34,7 +34,7 @@ if __name__ == '__main__':
     print(money2)
     money3 = money1 + money2
     print('Атрибуты экземпляра: ', vars(money1))
-    money4 = money1 * 5
+    money4 = money1 * 5  # money1.__mul__(5)
     print(money4)
-    money5 = 5 * money1
+    money5 = 5 * money1 # 5.__mul__(money1) -> NotImplemented -> money1.__rmul__(5) -> Done
     print(money5)
