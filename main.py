@@ -15,6 +15,14 @@ class Money(object):
     def __add__(self, other):
         return Money(self.rub + other.rub, self.kop + other.kop)
 
+    def __sub__(self, other):
+        ''' - '''
+        pass
+
+    def __truediv__(self, other):
+        ''' / '''
+        pass
+
 
 if __name__ == '__main__':
     money1 = Money(20, 120)
