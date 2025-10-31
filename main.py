@@ -19,6 +19,7 @@ class Money(object):
         ''' - '''
         pass
 
+
     def __truediv__(self, other):
         ''' / '''
         pass
